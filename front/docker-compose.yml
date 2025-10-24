@@ -1,0 +1,28 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: from_job_ui
+
+    # ← ここで .env を読み込む
+    env_file:
+      - .env
+
+    ports:
+      - "40080:3000"
+
+    # ホストのソースをマウント。node_modules は空マウントして上書き防止
+    volumes:
+      - ./:/app
+      - /app/node_modules
+
+    working_dir: /app
+
+    # dotenv/config をプリロードして Remix の dev サーバを起動
+    command: >
+      sh -c "
+        npm install &&
+        node -r dotenv/config ./node_modules/.bin/remix dev \
+          --host 0.0.0.0 --port 3000
+      "

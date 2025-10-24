@@ -1,0 +1,332 @@
+[
+	{
+		"title": "マスタ管理",
+		"icon": "RiDatabase2Line",
+		"submenu": [
+			{
+				"title": "マスタ一覧",
+				"icon": "RiFolder3Line",
+				"submenu": [
+					{
+						"title": "品目マスタ",
+						"icon": "RiFile3Line",
+						"link": "/master/list/item"
+					},
+					{
+						"title": "委託先マスタ",
+						"icon": "RiFolder3Line",
+						"submenu": [
+							{
+								"title": "製造委託先",
+								"icon": "RiFile3Line",
+								"link": "/master/list/outsourcing/manufacturing_consignment"
+							},
+							{
+								"title": "検査委託先",
+								"icon": "RiFile3Line",
+								"link": "/master/list/outsourcing/inspect_consignment"
+							},
+							{
+								"title": "国内物流",
+								"icon": "RiFile3Line",
+								"link": "/master/list/outsourcing/domestic_logistics"
+							},
+							{
+								"title": "フォワーダー",
+								"icon": "RiFile3Line",
+								"link": "/master/list/outsourcing/forwarder"
+							},
+							{
+								"title": "工事",
+								"icon": "RiFile3Line",
+								"link": "/master/list/outsourcing/construction"
+							}
+						]
+					},
+					{
+						"title": "販売先マスタ",
+						"icon": "RiFile3Line",
+						"link": "/master/list/sales_destination"
+					}
+				]
+			},
+			{
+				"title": "マスタ登録",
+				"icon": "RiFolder3Line",
+				"submenu": [
+					{
+						"title": "品目マスタ登録",
+						"icon": "RiFolder3Line",
+						"submenu": [
+							{
+								"title": "商品マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/item/product"
+							},
+							{
+								"title": "原材料マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/item/raw_materials"
+							},
+							{
+								"title": "資材マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/item/materials"
+							},
+							{
+								"title": "梱包資材マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/item/packing_materials"
+							},
+							{
+								"title": "半製品マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/item/semifinished_product"
+							}
+						]
+					},
+					{
+						"title": "取引先マスタ登録",
+						"icon": "RiFolder3Line",
+						"submenu": [
+							{
+								"title": "取引先マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/business_partner/supplier"
+							},
+							{
+								"title": "拠点マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/business_partner/location"
+							},
+							{
+								"title": "製造委託先マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/business_partner/manufacturing_consignment"
+							},
+							{
+								"title": "物流委託先マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/business_partner/logistics_consignment"
+							},
+							{
+								"title": "販売先マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/business_partner/sales_destination"
+							},
+							{
+								"title": "その他委託先マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/business_partner/other_consignment"
+							}
+						]
+					},
+					{
+						"title": "詳細マスタ登録",
+						"icon": "RiFolder3Line",
+						"submenu": [
+							{
+								"title": "処方マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/detail/prescription"
+							},
+							{
+								"title": "栄養成分マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/detail/nutritional"
+							},
+							{
+								"title": "BOMマスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/detail/bom"
+							}
+						]
+					},
+					{
+						"title": "その他マスタ登録",
+						"icon": "RiFolder3Line",
+						"submenu": [
+							{
+								"title": "バリエーションマスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/others/variation"
+							},
+							{
+								"title": "カテゴリマスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/others/category"
+							},
+							{
+								"title": "担当者マスタ",
+								"icon": "RiFile3Line",
+								"link": "/master/registration/others/staff"
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"title": "コード管理",
+		"icon": "RiNodeTree",
+		"submenu": [
+			{
+				"title": "親コード",
+				"icon": "RiFile3Line",
+				"link": "/code/parent_code/list"
+			},
+			{
+				"title": "商品コード",
+				"icon": "RiFile3Line",
+				"link": "/code/product_code/list"
+			},
+			{
+				"title": "Verコード",
+				"icon": "RiFile3Line",
+				"link": "/code/ver_code/list"
+			},
+			{
+				"title": "販売コード",
+				"icon": "RiFile3Line",
+				"link": "/code/sale_code/list"
+			},
+			{
+				"title": "処方コード",
+				"icon": "RiFile3Line",
+				"link": "/code/formula_code/list"
+			},
+			{
+				"title": "原料コード",
+				"icon": "RiFile3Line",
+				"link": "/code/raw_materials_code/list"
+			},
+			{
+				"title": "資材コード",
+				"icon": "RiFile3Line",
+				"link": "/code/supplies_code/list"
+			},
+			{
+				"title": "梱包資材コード",
+				"icon": "RiFile3Line",
+				"link": "/code/packing_material_code/list"
+			},
+			{
+				"title": "取引先コード",
+				"icon": "RiFile3Line",
+				"link": "/code/business_partner_code/list"
+			},
+			{
+				"title": "仕入先(製品)コード",
+				"icon": "RiFile3Line",
+				"link": "/code/supplier/product_code/list"
+			}
+		]
+	},
+	{
+		"title": "企画",
+		"icon": "RiLightbulbLine",
+		"submenu": [
+			{
+				"title": "Amazonデータ",
+				"icon": "RiFile3Line",
+				"link": "/planning/amazon_data/list"
+			},
+			{
+				"title": "企画一覧",
+				"icon": "RiFile3Line",
+				"link": "/planning/plan/list"
+			},
+			{
+				"title": "発売準備",
+				"icon": "RiFile3Line",
+				"link": "/planning/preparation_release/list"
+			}
+		]
+	},
+	{
+		"title": "発注生産",
+		"icon": "RiBuilding2Line",
+		"submenu": [
+			{
+				"title": "発注計画",
+				"icon": "RiFile3Line",
+				"link": "/production_management/project"
+			},
+			{
+				"title": "MRP",
+				"icon": "RiFile3Line",
+				"link": "/production_management/mrp"
+			},
+			{
+				"title": "購買管理",
+				"icon": "RiFile3Line",
+				"link": "/production_management/purchase/list"
+			},
+			{
+				"title": "生産スケジュール",
+				"icon": "RiFile3Line",
+				"link": "/production_management/schedule"
+			},
+			{
+				"title": "生産管理",
+				"icon": "RiFile3Line",
+				"link": "/production_management/production_control"
+			}
+		]
+	},
+	{
+		"title": "貿易・輸送",
+		"icon": "RiTruckLine",
+		"submenu": [
+			{
+				"title": "貿易管理",
+				"icon": "RiFile3Line",
+				"link": "/trade_transportation/trade_management"
+			},
+			{
+				"title": "輸送管理",
+				"icon": "RiFile3Line",
+				"link": "/trade_transportation/transport_management"
+			}
+		]
+	},
+	{
+		"title": "ワークフロー",
+		"icon": "RiFlowChart",
+		"submenu": [
+			{
+				"title": "承認待ち一覧",
+				"icon": "RiFile3Line",
+				"link": "/workflow/list"
+			},
+			{
+				"title": "設定",
+				"icon": "RiFile3Line",
+				"link": "/workflow/setting"
+			}
+		]
+	},
+	{
+		"title": "システム管理",
+		"icon": "RiSettings2Line",
+		"submenu": [
+			{
+				"title": "権限設定",
+				"icon": "RiFolder3Line",
+				"submenu": [
+					{
+						"title": "閲覧権限",
+						"icon": "RiFile3Line",
+						"link": "/admin/permission/browse"
+					}
+				]
+			},
+			{
+				"title": "タスク管理",
+				"icon": "RiFile3Line",
+				"link": "/tasks"
+			}
+		]
+	}
+]

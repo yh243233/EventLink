@@ -1,0 +1,20 @@
+# Git で不要なもの
+.git
+.gitignore
+
+# Node.js 依存はホストとマウント or イメージ内でインストールするので除外
+node_modules
+
+# ビルド結果もマウント時不要
+build
+
+# 環境変数ファイル（本番は別途 env_file で渡す）
+.env
+*.local
+
+# IDE／OS 固有ファイル
+.vscode
+.idea
+.DS_Store
+npm-debug.log*
+yarn-error.log*
