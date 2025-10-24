@@ -1,0 +1,7 @@
+/* sidebar */
+.main-sidebar a > img {
+	height: 100%;
+    padding: 5px;
+    background-color: #fff;
+    border-radius: 50%;
+}
